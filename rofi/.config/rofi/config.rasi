@@ -1,0 +1,87 @@
+configuration {
+    modes: "drun,run";
+    show-icons: true;
+    drun-display-format: "{name}";
+}
+
+* {
+    background: #1e1e2e;
+    surface: #313244;
+    foreground: #cdd6f4;
+    muted: #6c7086;
+    accent: #cba6f7;
+    selected-foreground: #1e1e2e;
+}
+
+window {
+    location: north;
+    anchor: north;
+    width: 100%;
+    padding: 10px 14px;
+    border: 0px;
+    background-color: @background;
+}
+
+mainbox {
+    children: [ inputbar, listview ];
+    spacing: 10px;
+}
+
+inputbar {
+    padding: 8px 12px;
+    border: 1px;
+    border-color: @accent;
+    border-radius: 8px;
+    background-color: @surface;
+    text-color: @foreground;
+}
+
+prompt {
+    text-color: @accent;
+}
+
+entry {
+    placeholder: "Search applications";
+    placeholder-color: @muted;
+    text-color: @foreground;
+}
+
+listview {
+    layout: horizontal;
+    lines: 100;
+    spacing: 8px;
+    scrollbar: false;
+    fixed-height: false;
+}
+
+element {
+    padding: 8px 12px;
+    border-radius: 8px;
+    background-color: transparent;
+    text-color: @foreground;
+}
+
+element normal.normal,
+element alternate.normal,
+element normal.active,
+element alternate.active,
+element normal.urgent,
+element alternate.urgent {
+    background-color: transparent;
+    text-color: @foreground;
+}
+
+element selected.normal,
+element selected.active,
+element selected.urgent {
+    background-color: @accent;
+    text-color: @selected-foreground;
+}
+
+element-icon {
+    size: 1.4em;
+}
+
+element-text {
+    text-color: inherit;
+}

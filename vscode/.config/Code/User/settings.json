@@ -1,0 +1,17 @@
+{
+    "workbench.colorTheme": "Catppuccin Mocha",
+    "workbench.iconTheme": "catppuccin-mocha",
+    "jdk.telemetry.enabled": false,
+    "redhat.telemetry.enabled": false,
+    "github.copilot.enable": {
+        "gdscript": true,
+        "java": true,
+        "c": true,
+        "python": true,
+        "cpp": true,
+        "latex": true,
+        "markdown": true
+    },
+    "chat.viewSessions.orientation": "stacked",
+    "gitlens.graph.details.location": "auto"
+}

@@ -1,0 +1,88 @@
+#![enable(implicit_some)]
+#![enable(unwrap_newtypes)]
+#![enable(unwrap_variant_newtypes)]
+(
+    background_color: Some("rgb(30, 30, 46)"),
+    text_color: Some("rgb(205, 214, 244)"),
+    header_background_color: Some("rgb(24, 24, 37)"),
+    modal_background_color: Some("rgb(24, 24, 37)"),
+    modal_backdrop: true,
+    format_tag_separator: " feat. ",
+    multiple_tag_resolution_strategy: All,
+    preview_label_style: (fg: "rgb(137, 220, 235)"),
+    preview_metadata_group_style: (fg: "rgb(203, 166, 247)", modifiers: "Bold"),
+    highlighted_item_style: (fg: "rgb(203, 166, 247)", modifiers: "Bold"),
+    current_item_style: (fg: "rgb(30, 30, 46)", bg: "rgb(137, 180, 250)", modifiers: "Bold"),
+    borders_style: (fg: "rgb(88, 91, 112)"),
+    highlight_border_style: (fg: "rgb(203, 166, 247)"),
+    symbols: (
+        song: "♪",
+        dir: "▸",
+        playlist: "♫",
+        marker: "◆",
+        ellipsis: "...",
+        song_style: (fg: "rgb(137, 220, 235)"),
+        dir_style: (fg: "rgb(137, 180, 250)"),
+        playlist_style: (fg: "rgb(203, 166, 247)"),
+    ),
+    level_styles: (
+        info: (fg: "rgb(137, 180, 250)", bg: "rgb(30, 30, 46)"),
+        warn: (fg: "rgb(249, 226, 175)", bg: "rgb(30, 30, 46)"),
+        error: (fg: "rgb(243, 139, 168)", bg: "rgb(30, 30, 46)"),
+        debug: (fg: "rgb(166, 227, 161)", bg: "rgb(30, 30, 46)"),
+        trace: (fg: "rgb(203, 166, 247)", bg: "rgb(30, 30, 46)"),
+    ),
+    progress_bar: (
+        symbols: ["╺", "━", "●", "─", "╸"],
+        track_style: (fg: "rgb(69, 71, 90)"),
+        elapsed_style: (fg: "rgb(137, 220, 235)"),
+        thumb_style: (fg: "rgb(203, 166, 247)"),
+        use_track_when_empty: true,
+    ),
+    scrollbar: (
+        symbols: ["│", "█", "▲", "▼"],
+        track_style: (fg: "rgb(49, 50, 68)"),
+        ends_style: (fg: "rgb(108, 112, 134)"),
+        thumb_style: (fg: "rgb(137, 180, 250)"),
+    ),
+    tab_bar: (
+        active_style: (fg: "rgb(30, 30, 46)", bg: "rgb(203, 166, 247)", modifiers: "Bold"),
+        inactive_style: (fg: "rgb(186, 194, 222)", bg: "rgb(24, 24, 37)"),
+    ),
+    song_table_format: [
+        (
+            prop: (kind: Property(Artist), default: (kind: Text("Unknown Artist"))),
+            label_prop: (kind: Text("Artist")),
+            width: "25%",
+        ),
+        (
+            prop: (kind: Property(Title), default: (kind: Text("Unknown Title"))),
+            label_prop: (kind: Text("Title")),
+            width: "40%",
+        ),
+        (
+            prop: (kind: Property(Album), style: (fg: "rgb(180, 190, 254)"), default: (kind: Text("Unknown Album"))),
+            label_prop: (kind: Text("Album")),
+            width: "25%",
+        ),
+        (
+            prop: (kind: Property(Duration), style: (fg: "rgb(166, 173, 200)"), default: (kind: Text("-"))),
+            label_prop: (kind: Text("Time")),
+            width: "10%",
+            alignment: Right,
+        ),
+    ],
+    cava: (
+        bar_symbols: ['▁', '▂', '▃', '▄', '▅', '▆', '▇', '█'],
+        bar_width: 1,
+        bar_spacing: 1,
+        bg_color: "rgb(30, 30, 46)",
+        orientation: Bottom,
+        bar_color: Gradient({
+            0: "rgb(166, 227, 161)",
+            55: "rgb(137, 220, 235)",
+            100: "rgb(203, 166, 247)",
+        }),
+    ),
+    layout: Pane(TabContent),
+)
