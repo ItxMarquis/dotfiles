@@ -5,6 +5,8 @@ personal [Arch Linux](https://archlinux.org/) dotfiles for an [i3](https://i3wm.
 special thanks to [Aglaia Norza](https://github.com/AglaiaNorza) for the inspiration, and to [typecraft](https://www.youtube.com/@typecraft_dev) and [bread on penguin](https://www.youtube.com/@BreadOnPenguins) for the tutorials
 ## Visual Demo
 
+Watch the desktop tour on YouTube clicking on the following image
+
 [![Watch the desktop tour on YouTube](https://img.youtube.com/vi/ovBMXstjHD8/hqdefault.jpg)](https://www.youtube.com/watch?v=ovBMXstjHD8)
 
 ## Warning 
